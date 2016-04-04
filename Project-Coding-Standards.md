@@ -36,3 +36,30 @@ dependencies: [
     .Package(url: "https://github.com/Zewo/Data.git", majorVersion: 0, minor: 4)
 ]
 ```
+
+### Type inference where possible
+
+Let the compiler do the work for you! It doesn't hurt readability.
+
+##### Use
+```swift
+struct Thing {
+    let id = 10
+}
+```
+
+##### Instead of
+```swift
+struct Thing {
+    let id: Int = 10
+}
+```
+
+##### Unless
+
+If the properties are optional, then you have to be explicit about it.
+```swift
+struct Thing {
+    let id: Int? = 10
+}
+```
