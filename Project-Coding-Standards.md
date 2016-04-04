@@ -74,6 +74,6 @@ Strive to use `struct` as much as possible. This makes your code safer and faste
 
 In Zewo (and Swift in general), composition is heavily preferred over inheritance. If you feel like inheritance makes more sense in your case, consult your fellow contributors before committing to it.
 
-### Use `let` by default, and change to `var` if mutating is necessary
+### Use `let` by default
 
 Immutability is a good pattern which reduces state in your code, often making it safer and easier to follow. However, don't hesitate to make a variable mutable if it makes sense.
