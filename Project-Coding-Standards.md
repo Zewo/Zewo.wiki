@@ -21,3 +21,18 @@ var connection : Connection
 ### New lines at the end of files
 
 Ensure you leave a trailing newline at the end of every file
+
+### Hanging Comma in the dependencies list
+
+##### Use
+```swift
+dependencies: [
+    .Package(url: "https://github.com/Zewo/Data.git", majorVersion: 0, minor: 4),
+]
+``` 
+##### Instead of
+```swift
+dependencies: [
+    .Package(url: "https://github.com/Zewo/Data.git", majorVersion: 0, minor: 4)
+]
+```
