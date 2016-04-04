@@ -1,1 +1,1 @@
-Docs can be found @ (https://github.com/Zewo/Docs)[github.com/Zewo/Docs]
+Docs can be found @ [github.com/Zewo/Docs](https://github.com/Zewo/Docs)
