@@ -63,3 +63,17 @@ struct Thing {
     let id: Int? = 10
 }
 ```
+
+## Patterns
+
+### Use value types unless reference semantics are necessary or make more sense
+
+Strive to use `struct` as much as possible. This makes your code safer and faster. If you do need reference semantics, it is fine to use `final class`.
+
+### Use the `final` keyword for classes unless inheritance makes more sense (it rarely does)
+
+In Zewo (and Swift in general), composition is heavily preferred over inheritance. If you feel like inheritance makes more sense in your case, consult your fellow contributors before committing to it.
+
+### Use `let` by default, and change to `var` if mutating is necessary
+
+Immutability is a good pattern which reduces state in your code, often making it safer and easier to follow. However, don't hesitate to make a variable mutable if it makes sense.
